@@ -44,7 +44,6 @@ services:
       network: host
       args:
         NEXT_SERVER_ACTIONS_ENCRYPTION_KEY: 7ROqjrb7jVRD/owZN1lnusJEjeuAlI8NczKT3mqOJkw=
-    container_name: frontend
     ports:
       - "127.0.0.1:3000:3000"
     restart: unless-stopped
